@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FirdaStecuAudio Pro</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://unpkg.com/wavesurfer.js"></script>
+</head>
+<body>
+<div class="wrap">
+<h1>🎵 FirdaStecuAudio Pro</h1>
+<input type="file" id="file" accept="audio/*">
+<div id="waveform"></div>
+<div class="controls">
+<button id="play">Play/Pause</button>
+<label>Volume <input type="range" id="volume" min="0" max="1" step="0.01" value="1"></label>
+<label>Speed <input type="range" id="speed" min="0.5" max="2" step="0.1" value="1"></label>
+</div>
+<audio id="audio" controls></audio>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

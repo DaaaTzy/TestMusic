@@ -1,0 +1,7 @@
+
+body{background:#08111f;color:white;font-family:Arial}
+.wrap{max-width:900px;margin:auto;padding:20px}
+h1{color:#4db8ff}
+#waveform{height:180px;border:1px solid #1d4ed8;margin:20px 0}
+.controls{display:flex;gap:15px;flex-wrap:wrap}
+button,input{padding:8px}
